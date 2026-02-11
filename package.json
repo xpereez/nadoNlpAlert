@@ -1,0 +1,12 @@
+{
+  "name": "nado-alert-tg",
+  "version": "1.0.0",
+  "description": "Telegram bot that alerts when Nado NLP vault has deposit space available",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7"
+  }
+}
